@@ -96,8 +96,8 @@ No local Java or Node installation required.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Shamshuu/Payment-Gateway-with-Async-Processing-and-Webhooks
-cd Payment-Gateway-with-Async-Processing-and-Webhooks
+git clone https://github.com/Vyshnavichakkapalli/Build-Production-Ready-Payment-Gateway-with-Async-Processing-and-Webhooks23A91A1274
+cd Build-Production-Ready-Payment-Gateway-with-Async-Processing-and-Webhooks23A91A1274
 ```
 
 ### 2. Start All Services
